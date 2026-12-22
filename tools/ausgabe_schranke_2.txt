@@ -1,0 +1,16 @@
+n=15 Q: 30 Instanzen, 0 Abbrüche, 8.6 s
+n=15 D: 30 Instanzen, 0 Abbrüche, 3.5 s
+n=15 Z: 30 Instanzen, 0 Abbrüche, 3.4 s
+n=15 P: 30 Instanzen, 0 Abbrüche, 3.2 s
+n=20 Q: 24 Instanzen, 0 Abbrüche, 13.6 s
+n=20 D: 24 Instanzen, 0 Abbrüche, 6.2 s
+n=20 Z: 24 Instanzen, 0 Abbrüche, 6.3 s
+n=20 P: 24 Instanzen, 0 Abbrüche, 8.0 s
+n=25 Q: 16 Instanzen, 0 Abbrüche, 24.8 s
+n=25 D: 16 Instanzen, 0 Abbrüche, 13.2 s
+n=25 Z: 16 Instanzen, 0 Abbrüche, 5.1 s
+n=25 P: 16 Instanzen, 0 Abbrüche, 19.4 s
+n=30 Q: 16 Instanzen, 0 Abbrüche, 47.6 s
+n=30 D: 16 Instanzen, 0 Abbrüche, 19.9 s
+n=30 Z: 16 Instanzen, 0 Abbrüche, 9.4 s
+n=30 P: 16 Instanzen, 0 Abbrüche, 79.3 s

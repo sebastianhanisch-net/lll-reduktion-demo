@@ -1,0 +1,15 @@
+...................                                                      [100%]
+============================ slowest 12 durations =============================
+8.84s call     tests/test_app.py::test_app_loads_without_exception_and_shows_every_section
+8.25s call     tests/test_layout.py::test_jede_aenderung_eines_reglers_hebt_die_hervorhebung_auf[1]
+7.95s call     tests/test_layout.py::test_angeklicktes_preset_ist_hervorgehoben_und_bleibt_es_im_naechsten_lauf
+7.79s call     tests/test_layout.py::test_jede_aenderung_eines_reglers_hebt_die_hervorhebung_auf[2]
+7.40s call     tests/test_app.py::test_every_family_and_dimension_does_not_raise
+6.87s call     tests/test_app.py::test_every_basis_choice_does_not_raise
+6.53s call     tests/test_app.py::test_every_delta_does_not_raise
+6.27s call     tests/test_app.py::test_every_preset_and_the_new_instance_button_do_not_raise
+5.86s call     tests/test_app.py::test_own_basis_input_never_raises
+5.62s call     tests/test_layout.py::test_jede_aenderung_eines_reglers_hebt_die_hervorhebung_auf[0]
+5.60s call     tests/test_layout.py::test_ein_preset_setzt_jeden_regler_auch_den_ohne_eintrag[namen1]
+4.95s call     tests/test_layout.py::test_ein_preset_setzt_jeden_regler_auch_den_ohne_eintrag[namen0]
+19 passed in 126.09s (0:02:06)

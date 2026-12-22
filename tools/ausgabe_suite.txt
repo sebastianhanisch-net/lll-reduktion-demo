@@ -1,0 +1,13 @@
+........................................................................ [ 34%]
+........................................................................ [ 69%]
+................................................................         [100%]
+============================= slowest 8 durations =============================
+10.89s call     tests/test_app.py::test_every_family_and_dimension_does_not_raise
+10.08s call     tests/test_runtime_imports.py::test_jede_importierte_bibliothek_steht_in_requirements
+9.35s call     tests/test_app.py::test_every_delta_does_not_raise
+8.67s call     tests/test_app.py::test_own_basis_input_never_raises
+7.88s call     tests/test_layout.py::test_jede_aenderung_eines_reglers_hebt_die_hervorhebung_auf[1]
+7.83s call     tests/test_app.py::test_free_generator_input_never_raises
+7.32s call     tests/test_layout.py::test_angeklicktes_preset_ist_hervorgehoben_und_bleibt_es_im_naechsten_lauf
+6.92s call     tests/test_app.py::test_every_preset_and_the_new_instance_button_do_not_raise
+208 passed in 184.92s (0:03:04)

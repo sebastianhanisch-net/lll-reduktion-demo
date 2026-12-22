@@ -1,0 +1,1 @@
+{'klein': {'basen': 27248, 'laenger_75': 2064, 'laenger_99': 0, 'laenger_1': 0, 'max_75': [45, 34], 'max_99': [1, 1], 'max_1': [1, 1], 'lagrange_gleich_1': 27248}, 'zufall': {'basen': 20000, 'laenger_75': 1916, 'laenger_99': 61, 'laenger_1': 0, 'max_75': [20945261, 15713650], 'max_99': [17521925, 17348218], 'max_1': [1, 1], 'lagrange_gleich_1': 20000}}
